@@ -1197,6 +1197,58 @@
         ]
       }
     ],
+    "github": [
+      {
+        "version": "1.0.0",
+        "file": "https://github.com/ROBCOATVG/slipwai-forge-github/releases/download/v1.0.0/github-1.0.0.tar.gz",
+        "sha256": "91854c3b3c68f1a8f09e7ececac575c901ec00dd0c08d022aec43516071430f6",
+        "kind": "forge",
+        "forge": {
+          "name": "github",
+          "label": "GitHub — repositories, pull requests and Actions on github.com or GitHub Enterprise Server",
+          "description": "GitHub as a slipwai forge: a project's repository and its Actions CI, reached through the gh command line.",
+          "kind": "forge",
+          "core": ">=9.1,<10",
+          "hosts": [
+            "github.com"
+          ],
+          "credential": {
+            "kind": "cli",
+            "tool": "gh",
+            "check": [
+              "gh",
+              "auth",
+              "status"
+            ],
+            "sign_in": "gh auth login"
+          },
+          "identity": "oidc",
+          "ci": {
+            "dialect": "actions",
+            "directory": ".github/workflows"
+          },
+          "capabilities": [
+            "dispatch",
+            "environments",
+            "failed-log",
+            "secrets",
+            "variables"
+          ],
+          "tags": [
+            "forge",
+            "github",
+            "actions"
+          ]
+        },
+        "publisher": "ROBCOATVG",
+        "description": "GitHub as a slipwai forge: a project's repository and its Actions CI, reached through the gh command line.",
+        "tags": [
+          "forge",
+          "github",
+          "actions"
+        ]
+      }
+    ],
     "go": [
       {
         "version": "1.0.0",
