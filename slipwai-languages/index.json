@@ -1197,6 +1197,61 @@
         ]
       }
     ],
+    "gitea": [
+      {
+        "version": "1.0.1",
+        "file": "https://github.com/ROBCOATVG/slipwai-forge-gitea/releases/download/v1.0.1/gitea-1.0.1.tar.gz",
+        "sha256": "cd396efe67c9321fce3d90442f96a2a1dd91c487276077af99bad531463bdbb8",
+        "kind": "forge",
+        "forge": {
+          "name": "gitea",
+          "label": "Gitea — a self-hosted forge with Actions, reached over its API with a token",
+          "description": "Gitea as a slipwai forge: a project's repository on a Gitea you run, created and read over its API with GITEA_TOKEN.",
+          "kind": "forge",
+          "core": ">=9.1,<10",
+          "hosts": [],
+          "probe": {
+            "path": "/api/v1/version",
+            "status": [
+              200
+            ]
+          },
+          "credential": {
+            "kind": "token",
+            "env": "GITEA_TOKEN",
+            "where": "Settings → Applications → Generate token"
+          },
+          "identity": "stored",
+          "ci": {
+            "dialect": "actions",
+            "directory": ".github/workflows",
+            "also": [
+              ".gitea/workflows"
+            ]
+          },
+          "capabilities": [
+            "dispatch",
+            "failed-log",
+            "secrets",
+            "variables"
+          ],
+          "tags": [
+            "forge",
+            "gitea",
+            "actions",
+            "self-hosted"
+          ]
+        },
+        "publisher": "ROBCOATVG",
+        "description": "Gitea as a slipwai forge: a project's repository on a Gitea you run, created and read over its API with GITEA_TOKEN.",
+        "tags": [
+          "forge",
+          "gitea",
+          "actions",
+          "self-hosted"
+        ]
+      }
+    ],
     "github": [
       {
         "version": "1.0.0",
