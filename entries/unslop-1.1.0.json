@@ -1,0 +1,29 @@
+{
+  "name": "unslop",
+  "version": "1.1.0",
+  "file": "https://github.com/ROBCOATVG/slipwai-extension-unslop/releases/download/v1.1.0/unslop-1.1.0.tar.gz",
+  "sha256": "a8b842bfbf8338b4abb132e6d4d2c0fea75aa5741efbca1a19a0b6573a450b81",
+  "kind": "extension",
+  "extension": {
+    "key": "unslop",
+    "name": "unslop",
+    "description": "Installs Damir Sokolovsky's unslop skill into every harness here: an ordered redline pass that turns AI-looking screens into a designed interface. Needs a browser app.",
+    "kind": "extension",
+    "core": ">=9.0,<10",
+    "publisher": "ROBCOATVG",
+    "tags": [
+      "dev-tooling",
+      "design"
+    ],
+    "ignore": "skills/unslop/\ntools/unslop/\n",
+    "hooks": {
+      "check": "hooks/check.py"
+    }
+  },
+  "publisher": "ROBCOATVG",
+  "description": "Installs Damir Sokolovsky's unslop skill into every harness here: an ordered redline pass that turns AI-looking screens into a designed interface. Needs a browser app.",
+  "tags": [
+    "dev-tooling",
+    "design"
+  ]
+}
