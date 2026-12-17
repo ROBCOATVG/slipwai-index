@@ -2318,6 +2318,91 @@
           }
         },
         "publisher": "ROBCOATVG"
+      },
+      {
+        "version": "1.2.0",
+        "file": "https://github.com/ROBCOATVG/slipwai-language-python/releases/download/v1.2.0/python-1.2.0.tar.gz",
+        "sha256": "81d2537afffa2b5daa1edfabcbe51e1cdd10134d67ecea256b64f2af69c1a062",
+        "kind": "language",
+        "language": {
+          "name": "python",
+          "core": ">=9.0,<10",
+          "order": 20,
+          "family": "python",
+          "backends": {
+            "python": {
+              "label": "Python — pip, Ruff, pytest",
+              "targets": [
+                "none",
+                "existing",
+                "aws",
+                "azure"
+              ],
+              "options": {
+                "http": [
+                  "none",
+                  "fastapi"
+                ],
+                "auth": [
+                  "none",
+                  "keycloak",
+                  "cognito",
+                  "entra",
+                  "auth0"
+                ],
+                "users": [
+                  "none",
+                  "keycloak",
+                  "cognito",
+                  "auth0"
+                ],
+                "persistence": [
+                  "memory",
+                  "sqlite",
+                  "postgres"
+                ],
+                "write-model": [
+                  "events",
+                  "state"
+                ]
+              },
+              "defaults": {
+                "http": "fastapi"
+              }
+            }
+          },
+          "axes": {
+            "http": {
+              "fastapi": {
+                "label": "FastAPI — JSON API on ASGI, schema-parsed at the edge",
+                "capabilities": [
+                  "http-fastapi"
+                ],
+                "features": [
+                  "fastapi"
+                ],
+                "containers": [],
+                "migrations": false,
+                "integration-suite": false,
+                "targets": [
+                  "none",
+                  "existing",
+                  "aws",
+                  "azure"
+                ],
+                "app-in-compose": true,
+                "repository-owned": [
+                  "packages/api-client"
+                ],
+                "web-app-owned": [
+                  "src/routes",
+                  "tests/routes"
+                ]
+              }
+            }
+          }
+        },
+        "publisher": "ROBCOATVG"
       }
     ],
     "typescript": [
